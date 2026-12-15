@@ -52,7 +52,7 @@ async function getWeatherData() {
     const unit = data.daily_units.temperature_2m_max; // °C or °F
 
     var htmlContent =
-      "<h2>7-Day Forecast for the weather outside the classroom</h2>";
+      "<h2>7-Day Forecast for the weather in manchester</h2>";
 
     // Loop through the 7 days of forecast data
     for (var i = 0; i < dates.length; i++) {
